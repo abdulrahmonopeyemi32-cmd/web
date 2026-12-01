@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: andalos;
+    color: black;
+    background-color: lightblue;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, blue,orange);
+    padding: 20px
+}
+.logo img{
+    width: 100px;
+}
+.links ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.links ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;   
+}
+.hamburger{
+    color: brown;
+    font-size: 25px;
+    cursor: pointer;
+    display: none;
+}
+@media screen and (max-width:400px) {
+    nav{
+        padding: 20px 5%;
+    }
+.links{
+    display: none;
+}
+.hamburger{
+    display: block;
+}
+}
+main{
+    min-height: 500px;
+    background-image: linear-gradient(
+    rgba(233, 89, 37, 0.787),
+    rgba(36, 64, 223, 0.787)),url(keonho.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    color: white;
+    padding: 80px 8%;
+    flex-direction: column;
+}
+main h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+    animation: fromleft 5s ease-in;
+}
+main p{
+    font-size: 20px;
+    max-width: 600px;
+    margin-bottom: 30px;
+    animation: fromright 5s ease-in-out;
+}
+main button{
+    display: inline-block;
+    padding: 14px 30px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-right: 10px;
+    font-size: 15px;
+    color: white;
+    background-color: deeppink;
+}
+@keyframes fromleft {
+    from{
+        opacity: 0;
+        transform: translateX(-600px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+@keyframes fromright {
+    from{
+        opacity: 0;
+        transform: translateX(600px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
