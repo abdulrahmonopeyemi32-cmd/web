@@ -48,7 +48,7 @@ main{
     min-height: 500px;
     background-image: linear-gradient(
     rgba(233, 89, 37, 0.787),
-    rgba(36, 64, 223, 0.787)),url(keonho.jpg);
+    rgba(36, 64, 223, 0.787)),url(download\ \(3\).jpg);
     background-size: cover;
     background-position: center;
     display: flex;
@@ -99,4 +99,33 @@ main button{
         opacity: 1;
         transform: translateX(0);
     }
+}
+.about{
+    padding: 80px 8%;
+}
+.sam{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    align-items: center;
+    gap: 40px;
+}
+.about h2{
+    font-size: 35px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: blueviolet;
+    font-weight: 900;
+}
+.about p{
+    font-size: 18px;
+    text-align: center;
+    color: blue;
+    margin-bottom: 30px;
+}
+.fromright img{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(233, 89, 37, 0.787);
 }
